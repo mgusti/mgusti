@@ -1,30 +1,56 @@
-## 👋 Hey there!
+<div align="center">
 
-I'm a web developer who enjoys building reliable systems and solving real-world problems — not just writing code, but making things actually work.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Muhammad%20Gusti%20Kurniawan&fontSize=36&fontColor=ffffff" width="100%" alt="header" />
 
-### 💻 What I Do
-- 🚀 Develop web applications (mainly backend-focused)  
-- ⚙️ Work with React, Laravel and modern web stacks  
-- 🐛 Debug and fix things that break in production  
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7DF1E&center=true&vCenter=true&width=500&lines=Halo%2C+aku+Gusti+%F0%9F%91%8B;IT+Support+%26+Full+Stack+Developer;JavaScript+%2B+Rust+enthusiast" alt="typing" />
 
-### 🌱 Currently Improving
-- Writing cleaner, more maintainable code  
-- Backend architecture & performance optimization  
-- Exploring better development workflows  
+<br/>
 
-### 🧠 Also Into
-- 🌐 Networking & system configuration
+<img src="https://media.giphy.com/media/tyttpGPiOxzxQHrRc2I/giphy.gif" width="480" alt="anime gif" />
 
-### 🤝 Open To
-- Collaboration on web projects  
-- Learning new tools & technologies  
-- Sharing knowledge and experiences  
+<br/>
 
-### 💬 Ask Me About
-- React, Laravel & backend development  
-- Debugging tricky issues  
-- Making systems more efficient  
+<a href="https://giphy.com/gifs/giffffr-tyttpGPiOxzxQHrRc2I">via GIPHY</a>
+
+</div>
+
+## 🧑‍💻 Tentang Aku
+
+- 💼 IT Support & Full Stack Developer
+- 📍 Jambi, Indonesia
+- 💛 Tertarik dengan **JavaScript** untuk membangun aplikasi web
+- 🦀 Tertarik dengan **Rust** karena cepat dan aman
+
+```js
+const gusti = {
+  role: ["IT Support", "Full Stack Developer"],
+  interests: ["JavaScript", "Rust"],
+  motto: "Ngoding, ngopi, ulangi ☕",
+};
+```
+
+## 🛠️ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,rust,nodejs,html,css,git,github,linux" alt="tech stack" />
+</div>
 
 ---
 
-> Build. Break. Fix. Repeat.
+<div align="center">
+
+## ☕ Dukung Aku dengan Solana
+
+Kalau karyaku bermanfaat, kamu bisa berdonasi lewat wallet Solana:
+
+```
+ALAMAT_WALLET_SOLANA_KAMU
+```
+
+<a href="https://solscan.io/account/ALAMAT_WALLET_SOLANA_KAMU">
+  <img src="https://img.shields.io/badge/Donasi-Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Donasi Solana" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
+
+</div>
