@@ -44,7 +44,7 @@ const gusti = {
 Kalau karyaku bermanfaat, kamu bisa berdonasi lewat wallet Solana:
 
 ```
-ALAMAT_WALLET_SOLANA_KAMU
+Arh2KcrvpdasMfz54drWnsjaA5HZDEXuDikVZ3netjBD
 ```
 
 <a href="https://solscan.io/account/ALAMAT_WALLET_SOLANA_KAMU">
