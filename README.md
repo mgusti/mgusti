@@ -47,7 +47,7 @@ Kalau karyaku bermanfaat, kamu bisa berdonasi lewat wallet Solana:
 Arh2KcrvpdasMfz54drWnsjaA5HZDEXuDikVZ3netjBD
 ```
 
-<a href="https://solscan.io/account/ALAMAT_WALLET_SOLANA_KAMU">
+<a href="https://solscan.io/account/Arh2KcrvpdasMfz54drWnsjaA5HZDEXuDikVZ3netjBD">
   <img src="https://img.shields.io/badge/Donasi-Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Donasi Solana" />
 </a>
 
