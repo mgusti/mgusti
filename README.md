@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Gusti%20Kurniawan&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Anime%20And%20Crypto Enthusiast&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Gusti%20Kurniawan&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Anime%20And%20Crypto%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Gusti+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Anime+Enthusiast+%F0%9F%8E%8C;Crypto+Investor+%F0%9F%9A%80;Cat+Lover+%F0%9F%90%B1;Code.+Coffee.+Anime.+Repeat.+%E2%98%95" />
 
