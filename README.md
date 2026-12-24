@@ -1,12 +1,12 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Gusti%20Kurniawan&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Anime%20And%20Crypto%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Muhammad%20Gusti%20Kurniawan&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20IT%20Enthusiast&descAlignY=60&descSize=15" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Gusti+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Code.+Coffee.+Anime.+Repeat.+%E2%98%95" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Gusti+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Clean+Code.+Coffee.+Repeat.+%E2%98%95" />
 
 <br/>
 
-<img src="https://media.giphy.com/media/tyttpGPiOxzxQHrRc2I/giphy.gif" width="450" alt="Anime vibes" />
+<img src="https://media.giphy.com/media/tyttpGPiOxzxQHrRc2I/giphy.gif" width="450" alt="Developer at work" />
 
 <br/>
 
@@ -15,15 +15,15 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3" width="100%" />
 
-## 🧑‍💻 About Me
+## 🧑💻 About Me
 
 Hi! I'm **Gusti**, an IT enthusiast and Full Stack Developer from Jambi, Indonesia.
 
 I enjoy building web applications, exploring new technologies, and experimenting with ideas that turn into something useful.
 
-When I'm not coding, you'll probably find me watching anime, checking crypto markets, or playing with cats. 🐱
+Outside of coding, I like reading, exploring new tools, and keeping up with the latest trends in technology.
 
 ```javascript
 const gusti = {
@@ -31,17 +31,14 @@ const gusti = {
     location: "Jambi, Indonesia",
     interests: [
         "Web Development",
-        "Anime & Japanese Culture",
-        "Cryptocurrency & Blockchain",
-        "Cats 🐱"
+        "Backend Engineering",
+        "Open Source",
+        "Problem Solving"
     ],
     techStack: ["JavaScript", "Node.js", "Rust"],
-    crypto: {
-        assets: ["BTC", "ETH", "SOL"],
-        mindset: "High Risk, High Reward 🚀"
-    },
-    hobbies: ["Coding", "Anime", "Coffee", "Cats"],
-    motto: "Code your dreams, embrace the risk, enjoy the journey."
+    currentlyLearning: ["Rust", "Laravel"],
+    hobbies: ["Coding", "Coffee", "Reading", "Music"],
+    motto: "Write clean code, keep learning, enjoy the journey."
 };
 ```
 
@@ -53,20 +50,22 @@ const gusti = {
 
 </div>
 
-## 🎌 Anime • ₿ Crypto • 🐱 Cats
+## 🎯 Focus Areas
 
 <div align="center">
 
-| 🎌 Anime Enthusiast | ₿ Crypto Investor | 🐱 Cat Lover |
+| 🌐 Web Development | ⚙️ Backend Engineering | 📚 Continuous Learning |
 |:---:|:---:|:---:|
-| Anime & Manga | BTC • ETH • SOL | Cats make life better |
-| Waifu Culture | High Risk Taker | Professional Cat Admirer |
+| Frontend & Backend | APIs & Databases | Exploring new technologies |
+| Clean & Maintainable Code | Performance & Security | Open Source Enthusiast |
 
 </div>
 
 **My philosophy:**
 
-> Life is too short to write boring code, skip good anime, and ignore cute cats.
+> Life is too short to write boring code. Build useful things, keep learning, and enjoy the process.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3" width="100%" />
 
 ## 📊 GitHub Analytics
 
@@ -80,7 +79,43 @@ const gusti = {
 
 </div>
 
----
+## 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mgusti&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&area_color=302b63&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mgusti/mgusti/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mgusti/mgusti/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/mgusti/mgusti/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=mgusti&column=7&no-frame=true&no-bg=true&title_color=a78bfa&icon_color=8b5cf6" width="100%" />
+
+</div>
+
+## 💬 Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3" width="100%" />
 
 ## 🚀 Support My Work
 
@@ -100,7 +135,7 @@ Arh2KcrvpdasMfz54drWnsjaA5HZDEXuDikVZ3netjBD
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,50:302b63,100:24243e&height=3" width="100%" />
 
 <div align="center">
 
