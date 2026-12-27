@@ -87,14 +87,6 @@ const gusti = {
 
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mgusti&column=7&no-frame=true&no-bg=true&title_color=a78bfa&icon_color=8b5cf6" width="100%" />
-
-</div>
-
 ## 💬 Dev Quote
 
 <div align="center">
