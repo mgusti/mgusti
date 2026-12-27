@@ -71,19 +71,7 @@ const gusti = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mgusti&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mgusti&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" />
-
 <img src="https://streak-stats.demolab.com?user=mgusti&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6" />
-
-</div>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mgusti&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&area_color=302b63&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 
 </div>
 
